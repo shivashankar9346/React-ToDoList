@@ -1,0 +1,94 @@
+*{
+  padding: 0;;
+  margin: 0;;
+  box-sizing: border-box;
+}
+body{
+  width: 100%;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: sans-serif;
+}
+.Container{
+  width: 550px;
+  height: max-content;
+  border: 1px solid rgb(63, 62, 62);
+  border-radius: 10px;
+  background-color: #d5e1e438;
+  padding-block: 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+h1{
+  margin: 10px;
+}
+.input-feild{
+  width: 100%;
+  padding: 15px;
+  display: flex;
+  justify-content: space-between;
+}
+.input-feild input{
+  width: 75%;
+  padding: 10px;
+  border-radius: 5px;
+  font-size: 15px;
+}
+.input-feild button{
+  padding: 10px;
+  border-radius: 5px;
+  font-size: 15px;
+  font-family: inherit;
+  cursor: pointer;
+  background-color: rgb(144, 144, 243);
+  border: #8f8989;
+  color: #fff;
+}
+.input-feild button:hover{
+  background-color: rgb(19, 118, 204);
+  color: #fff;
+}
+#para{
+  padding: 10px;
+}
+ul{
+  width: 100%;
+}
+li{
+  list-style: none;
+  padding: 10px;
+
+}
+
+.task-list{
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  padding-inline: 10px;
+  margin-block: 5px;
+  background-color: #eae4f4;
+}
+.wrap-input{
+  width: 100%;
+  display: flex;
+}
+.wrap-input input{
+  transform: scale(1.5);
+}
+.task-list button{
+  all: unset;
+  background-color: red;
+  padding: 3px 10px;
+  border-radius: 5px;
+  color: #fff;
+  font-size: 14px;
+  cursor: pointer;
+}
+.wrap-button{
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
